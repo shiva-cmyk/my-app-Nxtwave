@@ -1,0 +1,72 @@
+.carousel-section {
+    padding: 40px;
+    overflow: hidden;
+}
+
+.carousel-section h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+}
+
+.carousel-track.left {
+    animation: scrollLeft 40s linear infinite;
+}
+
+.carousel-track.right {
+    animation: scrollRight 40s linear infinite;
+}
+
+.carousel-track:hover {
+    animation-play-state: paused;
+}
+
+.carousel-link {
+    text-decoration: none;
+}
+
+.carousel-card {
+    width: 180px;
+    position: relative;
+}
+
+.carousel-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.carousel-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    border-radius: 0 0 10px 10px;
+}
+
+@keyframes scrollLeft {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes scrollRight {
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}

@@ -1,0 +1,31 @@
+.notfound-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: #0f172a;
+    color: white;
+}
+
+.notfound-container h1 {
+    font-size: 120px;
+    margin: 0;
+}
+
+.notfound-container h2 {
+    margin-top: 10px;
+}
+
+.notfound-container p {
+    color: #cbd5e1;
+    margin: 20px 0;
+}
+
+.notfound-container button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

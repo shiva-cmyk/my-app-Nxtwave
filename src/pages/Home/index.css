@@ -1,0 +1,32 @@
+.home-container {
+    min-height: 100vh;
+    background: #0f172a;
+    color: white;
+}
+
+.hero-section {
+    background-image: url("https://picsum.photos/seed/nxtflixhero/1600/900");
+    background-size: cover;
+    background-position: center;
+
+    padding: 120px 80px;
+}
+
+.hero-section h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    width: 500px;
+    line-height: 1.7;
+}
+
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    padding: 40px;
+    align-items: start;
+}

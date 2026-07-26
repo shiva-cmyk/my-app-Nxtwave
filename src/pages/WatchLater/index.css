@@ -1,0 +1,21 @@
+.watchlater-container {
+    min-height: 100vh;
+    background: #0f172a;
+    color: white;
+    padding: 40px;
+}
+
+.empty-view {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.movie-grid {
+    margin-top: 30px;
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+
+    gap: 25px;
+}
