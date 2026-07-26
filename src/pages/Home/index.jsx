@@ -30,11 +30,10 @@ function Home() {
 
             <div className="home-container">
                 <section className="hero-section">
-                    <h1>Discover your next favourite</h1>
+                    <h1>Discover your next favorite movie</h1>
 
                     <p>
-                        Browse movies, explore genres and save your favourites to Watch
-                        Later.
+                        Browse movies, explore genres, and save your favorites for later.
                     </p>
                 </section>
                 <MovieCarousel

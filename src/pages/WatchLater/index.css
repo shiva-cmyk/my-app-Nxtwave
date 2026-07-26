@@ -12,10 +12,21 @@
 
 .movie-grid {
     margin-top: 30px;
-
     display: grid;
-
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-
     gap: 25px;
+}
+
+@media (max-width: 768px) {
+    .watchlater-container {
+        padding: 20px;
+    }
+
+    .empty-view {
+        margin-top: 60px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    }
 }

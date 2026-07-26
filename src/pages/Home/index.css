@@ -8,7 +8,6 @@
     background-image: url("https://picsum.photos/seed/nxtflixhero/1600/900");
     background-size: cover;
     background-position: center;
-
     padding: 120px 80px;
 }
 
@@ -18,10 +17,9 @@
 }
 
 .hero-section p {
-    width: 500px;
+    max-width: 500px;
     line-height: 1.7;
 }
-
 
 .movie-grid {
     display: grid;
@@ -29,4 +27,23 @@
     gap: 24px;
     padding: 40px;
     align-items: start;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 80px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    .movie-grid {
+        padding: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    }
 }

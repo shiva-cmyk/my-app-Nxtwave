@@ -21,3 +21,14 @@
 .genre-btn.active {
     background: #e50914;
 }
+
+@media (max-width: 768px) {
+    .genre-container {
+        padding: 16px 20px;
+    }
+
+    .genre-btn {
+        padding: 8px 14px;
+        font-size: 0.95rem;
+    }
+}

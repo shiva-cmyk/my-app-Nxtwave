@@ -14,6 +14,15 @@
     width: max-content;
 }
 
+@media (max-width: 768px) {
+    .carousel-section {
+        padding: 20px;
+    }
+
+    .carousel-card {
+        width: 150px;
+    }
+}
 .carousel-track.left {
     animation: scrollLeft 40s linear infinite;
 }
